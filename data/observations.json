@@ -4007,5 +4007,35 @@
     "score": 54.5,
     "revenue36mHigh": false,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1476",
+    "name": "儒鴻",
+    "listedDate": "2026-11-25",
+    "listedPrice": 368.5,
+    "grade": "C",
+    "score": 59.9,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1477",
+    "name": "聚陽",
+    "listedDate": "2026-11-25",
+    "listedPrice": 223,
+    "grade": "C",
+    "score": 57,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2610",
+    "name": "華航",
+    "listedDate": "2026-11-25",
+    "listedPrice": 22,
+    "grade": "C",
+    "score": 56.1,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
   }
 ]
