@@ -1,6 +1,6 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-11-27T22:03:59.324Z",
+  "generatedAt": "2026-11-28T10:33:25.215Z",
   "dataStatus": "COMPLETE",
   "candidateStatus": "VERIFIED",
   "potentialStocks": [
@@ -29,7 +29,7 @@
       ],
       "riskReasons": [],
       "technical": {
-        "barCount": 129,
+        "barCount": 128,
         "latestDate": "2026-11-27",
         "close": 369,
         "ma20": 359.05,
@@ -120,7 +120,7 @@
       ],
       "riskReasons": [],
       "technical": {
-        "barCount": 129,
+        "barCount": 128,
         "latestDate": "2026-11-27",
         "close": 165.5,
         "ma20": 162.85,
@@ -12731,7 +12731,7 @@
     }
   ],
   "manifest": {
-    "generatedAt": "2026-11-27T22:03:59.324Z",
+    "generatedAt": "2026-11-28T10:33:25.215Z",
     "status": "COMPLETE",
     "canPublishRanking": true,
     "sourceDates": {
@@ -12750,9 +12750,9 @@
       "prices": {
         "provider": "TWSE_MI_INDEX",
         "date": "2026-11-27",
-        "rows": 140787,
+        "rows": 139699,
         "coverage": {
-          "dates": 129,
+          "dates": 128,
           "minimumDates": 120,
           "sufficient": true
         },
@@ -12821,6 +12821,6 @@
         "warning": null
       }
     },
-    "payloadSha256": "7a321ea8ad9e2cc3ce229fbeb6b0e6a5d044a44d3100b1f9dd2c2867aa54a3e4"
+    "payloadSha256": "5ed8ae7ecaa6b9d70a396b8683d25fa05065d20829cef0b8e1f034d18c3e00fd"
   }
 }
