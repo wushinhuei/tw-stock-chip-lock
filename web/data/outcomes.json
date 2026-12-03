@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T12:02:24.892Z",
+  "generatedAt": "2026-12-03T15:59:50.118Z",
   "observations": [
     {
       "symbol": "1101",
@@ -10938,7 +10938,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0464,
-      "maximumDrawdown20d": -0.1562
+      "maximumDrawdown20d": -0.1613
     },
     {
       "symbol": "2891",
@@ -10997,7 +10997,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.3638,
+      "maximumReturn20d": 0.461,
       "maximumDrawdown20d": -0.0714
     },
     {
@@ -11027,7 +11027,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.2338,
+      "maximumReturn20d": 0.2839,
       "maximumDrawdown20d": 0.0397
     },
     {
@@ -11118,7 +11118,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0277,
-      "maximumDrawdown20d": -0.1713
+      "maximumDrawdown20d": -0.1762
     },
     {
       "symbol": "2886",
@@ -11208,7 +11208,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0278,
-      "maximumDrawdown20d": -0.0062
+      "maximumDrawdown20d": -0.0154
     },
     {
       "symbol": "2618",
@@ -11268,7 +11268,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0277,
-      "maximumDrawdown20d": -0.1713
+      "maximumDrawdown20d": -0.1762
     },
     {
       "symbol": "2886",
@@ -11418,7 +11418,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0091,
-      "maximumDrawdown20d": -0.0242
+      "maximumDrawdown20d": -0.0333
     },
     {
       "symbol": "2618",
@@ -11478,7 +11478,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.0212,
-      "maximumDrawdown20d": -0.1936
+      "maximumDrawdown20d": -0.1985
     },
     {
       "symbol": "5880",
@@ -11747,7 +11747,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.1116,
+      "maximumReturn20d": 0.183,
       "maximumDrawdown20d": -0.0179
     },
     {
@@ -11796,9 +11796,9 @@
           "excessReturn": -0.071
         },
         "10": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.0104,
+          "benchmarkReturn": 0.0998,
+          "excessReturn": -0.1102
         },
         "20": {
           "return": null,
@@ -11826,9 +11826,9 @@
           "excessReturn": -0.0605
         },
         "10": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.0378,
+          "benchmarkReturn": 0.0998,
+          "excessReturn": -0.1376
         },
         "20": {
           "return": null,
@@ -11897,7 +11897,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.1318,
+      "maximumReturn20d": 0.2045,
       "maximumDrawdown20d": 0.0068
     },
     {
@@ -11927,7 +11927,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.1242,
+      "maximumReturn20d": 0.1964,
       "maximumDrawdown20d": 0.0068
     },
     {
@@ -11987,7 +11987,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.1067,
+      "maximumReturn20d": 0.1778,
       "maximumDrawdown20d": -0.0089
     },
     {
@@ -12107,7 +12107,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.1166,
+      "maximumReturn20d": 0.1883,
       "maximumDrawdown20d": 0.0448
     },
     {
@@ -12151,9 +12151,9 @@
       "candidateStatus": "VERIFIED",
       "horizons": {
         "5": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.0326,
+          "benchmarkReturn": 0.0684,
+          "excessReturn": -0.0358
         },
         "10": {
           "return": null,
@@ -12181,9 +12181,9 @@
       "candidateStatus": "VERIFIED",
       "horizons": {
         "5": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.1373,
+          "benchmarkReturn": 0.0684,
+          "excessReturn": 0.0689
         },
         "10": {
           "return": null,
@@ -12197,7 +12197,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.0687,
+      "maximumReturn20d": 0.1373,
       "maximumDrawdown20d": 0.0086
     },
     {
@@ -12211,9 +12211,9 @@
       "candidateStatus": "VERIFIED",
       "horizons": {
         "5": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.042,
+          "benchmarkReturn": 0.0684,
+          "excessReturn": -0.1104
         },
         "10": {
           "return": null,
@@ -12228,7 +12228,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.006,
-      "maximumDrawdown20d": -0.033
+      "maximumDrawdown20d": -0.042
     },
     {
       "symbol": "1476",
@@ -12288,11 +12288,71 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.003,
-      "maximumDrawdown20d": -0.0272
+      "maximumDrawdown20d": -0.0363
+    },
+    {
+      "symbol": "2618",
+      "name": "長榮航",
+      "listedDate": "2026-12-03",
+      "listedPrice": 46.75,
+      "grade": "C",
+      "score": 52.5,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "5521",
+      "name": "工信",
+      "listedDate": "2026-12-03",
+      "listedPrice": 11.4,
+      "grade": "C",
+      "score": 51.1,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
     }
   ],
   "summary": {
-    "total": 410,
+    "total": 412,
     "completed": 361,
     "groups": {
       "A": {

@@ -4087,5 +4087,25 @@
     "score": 51.8,
     "revenue36mHigh": false,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2618",
+    "name": "長榮航",
+    "listedDate": "2026-12-03",
+    "listedPrice": 46.75,
+    "grade": "C",
+    "score": 52.5,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "5521",
+    "name": "工信",
+    "listedDate": "2026-12-03",
+    "listedPrice": 11.4,
+    "grade": "C",
+    "score": 51.1,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
   }
 ]
