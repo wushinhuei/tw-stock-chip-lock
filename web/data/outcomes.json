@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-05T10:49:21.334Z",
+  "generatedAt": "2026-12-08T03:05:40.210Z",
   "observations": [
     {
       "symbol": "1101",
@@ -10931,14 +10931,14 @@
           "excessReturn": 0.0125
         },
         "20": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.1784,
+          "benchmarkReturn": -0.0595,
+          "excessReturn": -0.1189
         }
       },
-      "status": "PENDING",
+      "status": "COMPLETE",
       "maximumReturn20d": 0.0464,
-      "maximumDrawdown20d": -0.1613
+      "maximumDrawdown20d": -0.1784
     },
     {
       "symbol": "2891",
@@ -10961,14 +10961,14 @@
           "excessReturn": -0.0522
         },
         "20": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.1897,
+          "benchmarkReturn": -0.0595,
+          "excessReturn": -0.1302
         }
       },
-      "status": "PENDING",
+      "status": "COMPLETE",
       "maximumReturn20d": 0.0369,
-      "maximumDrawdown20d": -0.1621
+      "maximumDrawdown20d": -0.1897
     },
     {
       "symbol": "2355",
@@ -11118,7 +11118,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0277,
-      "maximumDrawdown20d": -0.1762
+      "maximumDrawdown20d": -0.1931
     },
     {
       "symbol": "2886",
@@ -11148,7 +11148,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0221,
-      "maximumDrawdown20d": -0.1319
+      "maximumDrawdown20d": -0.1439
     },
     {
       "symbol": "2891",
@@ -11178,7 +11178,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0535,
-      "maximumDrawdown20d": -0.1486
+      "maximumDrawdown20d": -0.1767
     },
     {
       "symbol": "2412",
@@ -11268,7 +11268,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0277,
-      "maximumDrawdown20d": -0.1762
+      "maximumDrawdown20d": -0.1931
     },
     {
       "symbol": "2886",
@@ -11298,7 +11298,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0184,
-      "maximumDrawdown20d": -0.1351
+      "maximumDrawdown20d": -0.1471
     },
     {
       "symbol": "2891",
@@ -11328,7 +11328,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0438,
-      "maximumDrawdown20d": -0.1565
+      "maximumDrawdown20d": -0.1844
     },
     {
       "symbol": "5880",
@@ -11478,7 +11478,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.0212,
-      "maximumDrawdown20d": -0.1985
+      "maximumDrawdown20d": -0.2148
     },
     {
       "symbol": "5880",
@@ -11916,9 +11916,9 @@
           "excessReturn": -0.0461
         },
         "10": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.1264,
+          "benchmarkReturn": 0.0534,
+          "excessReturn": 0.073
         },
         "20": {
           "return": null,
@@ -11958,7 +11958,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0445,
-      "maximumDrawdown20d": -0.0054
+      "maximumDrawdown20d": -0.0148
     },
     {
       "symbol": "1477",
@@ -12048,7 +12048,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0278,
-      "maximumDrawdown20d": -0.0772
+      "maximumDrawdown20d": -0.0792
     },
     {
       "symbol": "1476",
@@ -12078,7 +12078,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0502,
-      "maximumDrawdown20d": 0
+      "maximumDrawdown20d": -0.0095
     },
     {
       "symbol": "1477",
@@ -12168,7 +12168,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0502,
-      "maximumDrawdown20d": 0.0014
+      "maximumDrawdown20d": -0.0095
     },
     {
       "symbol": "1477",
@@ -12227,7 +12227,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": -0.006,
+      "maximumReturn20d": -0.003,
       "maximumDrawdown20d": -0.042
     },
     {
@@ -12258,7 +12258,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0488,
-      "maximumDrawdown20d": 0.0176
+      "maximumDrawdown20d": -0.0108
     },
     {
       "symbol": "2412",
@@ -12287,7 +12287,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": -0.003,
+      "maximumReturn20d": 0.003,
       "maximumDrawdown20d": -0.0363
     },
     {
@@ -12318,7 +12318,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.0406,
-      "maximumDrawdown20d": -0.0406
+      "maximumDrawdown20d": -0.0428
     },
     {
       "symbol": "5521",
@@ -12347,7 +12347,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0,
+      "maximumReturn20d": 0.0263,
       "maximumDrawdown20d": 0
     },
     {
@@ -12377,8 +12377,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": -0.0216,
+      "maximumDrawdown20d": -0.0216
     },
     {
       "symbol": "5521",
@@ -12407,13 +12407,73 @@
         }
       },
       "status": "PENDING",
+      "maximumReturn20d": 0.0263,
+      "maximumDrawdown20d": 0.0263
+    },
+    {
+      "symbol": "1477",
+      "name": "聚陽",
+      "listedDate": "2026-12-07",
+      "listedPrice": 249.5,
+      "grade": "C",
+      "score": 59.1,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "2603",
+      "name": "長榮",
+      "listedDate": "2026-12-07",
+      "listedPrice": 260,
+      "grade": "C",
+      "score": 52.1,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
       "maximumReturn20d": null,
       "maximumDrawdown20d": null
     }
   ],
   "summary": {
-    "total": 414,
-    "completed": 364,
+    "total": 416,
+    "completed": 366,
     "groups": {
       "A": {
         "count": 0,
@@ -12426,9 +12486,9 @@
         "hitRate20d": 0.25
       },
       "C": {
-        "count": 317,
-        "average20dReturn": -0.0818,
-        "hitRate20d": 0.2997
+        "count": 319,
+        "average20dReturn": -0.0824,
+        "hitRate20d": 0.2978
       },
       "REVENUE_HIGH": {
         "count": 175,
@@ -12436,9 +12496,9 @@
         "hitRate20d": 0.1371
       },
       "OTHER": {
-        "count": 189,
-        "average20dReturn": -0.0276,
-        "hitRate20d": 0.4603
+        "count": 191,
+        "average20dReturn": -0.0292,
+        "hitRate20d": 0.4555
       }
     }
   }

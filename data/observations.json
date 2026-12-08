@@ -4127,5 +4127,25 @@
     "score": 51.1,
     "revenue36mHigh": false,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1477",
+    "name": "聚陽",
+    "listedDate": "2026-12-07",
+    "listedPrice": 249.5,
+    "grade": "C",
+    "score": 59.1,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2603",
+    "name": "長榮",
+    "listedDate": "2026-12-07",
+    "listedPrice": 260,
+    "grade": "C",
+    "score": 52.1,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
   }
 ]
