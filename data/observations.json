@@ -4147,5 +4147,15 @@
     "score": 52.1,
     "revenue36mHigh": false,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2603",
+    "name": "長榮",
+    "listedDate": "2026-12-08",
+    "listedPrice": 259.5,
+    "grade": "C",
+    "score": 51.9,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
   }
 ]
