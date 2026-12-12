@@ -1,9 +1,100 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-12T06:39:13.538Z",
+  "generatedAt": "2026-12-12T17:00:43.229Z",
   "dataStatus": "COMPLETE",
   "candidateStatus": "VERIFIED",
   "potentialStocks": [
+    {
+      "symbol": "2412",
+      "name": "中華電",
+      "market": "TWSE",
+      "eligible": true,
+      "candidateStatus": "VERIFIED",
+      "score": 54.9,
+      "rawScore": 54.9,
+      "scoreDenominator": 100,
+      "grade": "C",
+      "scoreBreakdown": {
+        "holders": 13,
+        "institutional": 12.736,
+        "technical": 19.2,
+        "revenue": 3,
+        "credit": 2,
+        "liquidity": 5,
+        "penalties": 0
+      },
+      "positiveReasons": [
+        "投信連買至少3日",
+        "距60日頸線-1.5%"
+      ],
+      "riskReasons": [],
+      "technical": {
+        "barCount": 128,
+        "latestDate": "2026-12-11",
+        "close": 168.5,
+        "ma20": 164.475,
+        "ma60": 156.0833,
+        "averageVolume20": 29768.796,
+        "averageTradeValue20": 4922028017,
+        "prior60High": 171,
+        "necklineDistance": -0.0146,
+        "return20d": 0.0212,
+        "platformRange60": 0.2302,
+        "latestVolumeRatio20": 0.2973,
+        "latestVolume120High": false,
+        "baseGatePass": true
+      },
+      "holders": {
+        "weeks": 3,
+        "largeHolderRatios": [
+          1.7879,
+          1.7888,
+          1.7892000000000001
+        ],
+        "totalHolders": [
+          576642,
+          576038,
+          576894
+        ],
+        "ratioIncreasing": true,
+        "holderCountDecreasing": false,
+        "twoWeekLargeHolderChange": 0.0013
+      },
+      "institutional": {
+        "trustBuyStreak": 5,
+        "foreignBuyStreak": 0,
+        "concentration5d": 0.0478,
+        "sameDayForeignTrustBuy": false,
+        "simultaneousBuy3d": false
+      },
+      "revenue": {
+        "monthlyRevenue": 23344071,
+        "latestRevenueMonth": "2026-11",
+        "revenueYoY": 0.0881,
+        "revenue36mHigh": false,
+        "revenueDataStatus": "COMPLETE",
+        "validMonths": 36
+      },
+      "credit": {
+        "marginBalance": 715,
+        "shortBalance": 311,
+        "shortToMarginRatio": 0.435,
+        "margin5dChange": -0.3755
+      },
+      "mopsDisclosures": [],
+      "riskEvents": [
+        {
+          "symbol": "2412",
+          "name": "中華電",
+          "date": "2026-05-29",
+          "publishedDate": "2026-12-11",
+          "eventType": "SHAREHOLDER_MEETING",
+          "meetingType": "常會",
+          "electronicVoting": "強制",
+          "source": "MOPS_T187AP41_L"
+        }
+      ]
+    },
     {
       "symbol": "1477",
       "name": "聚陽",
@@ -49,16 +140,16 @@
         "largeHolderRatios": [
           1.5088,
           1.5108000000000001,
-          1.5392000000000001
+          1.5539999999999998
         ],
         "totalHolders": [
           52508,
           50106,
-          46444
+          44804
         ],
         "ratioIncreasing": true,
         "holderCountDecreasing": true,
-        "twoWeekLargeHolderChange": 0.0304
+        "twoWeekLargeHolderChange": 0.0452
       },
       "institutional": {
         "trustBuyStreak": 0,
@@ -12417,14 +12508,14 @@
     }
   ],
   "manifest": {
-    "generatedAt": "2026-12-12T06:39:13.538Z",
+    "generatedAt": "2026-12-12T17:00:43.229Z",
     "status": "COMPLETE",
     "canPublishRanking": true,
     "sourceDates": {
       "prices": "2026-12-11",
       "institutional": "2026-12-11",
       "margin": "2026-12-11",
-      "tdcc": "2026-12-04",
+      "tdcc": "2026-12-11",
       "mops": "2026-12-11",
       "shareholderMeetings": "2026-12-31",
       "exRights": "2026-12-30",
@@ -12471,8 +12562,8 @@
       },
       "tdcc": {
         "provider": "TDCC_1_5",
-        "date": "2026-12-04",
-        "rows": 8980,
+        "date": "2026-12-11",
+        "rows": 8984,
         "snapshots": 3,
         "ok": true,
         "warning": null
@@ -12507,6 +12598,6 @@
         "warning": null
       }
     },
-    "payloadSha256": "aaff9d8f864a54dc0196c1d1613d61362c311d8c3616760225fff699359cdd00"
+    "payloadSha256": "4e4f2d42661707ce348b70ba535ac33e9fd91a29e146fcf2c1e06c4a23bf5599"
   }
 }

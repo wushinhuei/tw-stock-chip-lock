@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-12T06:39:13.538Z",
+  "generatedAt": "2026-12-12T17:00:43.229Z",
   "observations": [
     {
       "symbol": "1101",
@@ -12589,10 +12589,40 @@
       "status": "PENDING",
       "maximumReturn20d": null,
       "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "2412",
+      "name": "中華電",
+      "listedDate": "2026-12-11",
+      "listedPrice": 168.5,
+      "grade": "C",
+      "score": 54.9,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
     }
   ],
   "summary": {
-    "total": 420,
+    "total": 421,
     "completed": 384,
     "groups": {
       "A": {
