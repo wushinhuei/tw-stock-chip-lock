@@ -4197,5 +4197,55 @@
     "score": 54.9,
     "revenue36mHigh": false,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1229",
+    "name": "聯華",
+    "listedDate": "2026-12-16",
+    "listedPrice": 41.1,
+    "grade": "C",
+    "score": 53.2,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1476",
+    "name": "儒鴻",
+    "listedDate": "2026-12-16",
+    "listedPrice": 386.5,
+    "grade": "C",
+    "score": 53,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1477",
+    "name": "聚陽",
+    "listedDate": "2026-12-16",
+    "listedPrice": 276,
+    "grade": "C",
+    "score": 61,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2412",
+    "name": "中華電",
+    "listedDate": "2026-12-16",
+    "listedPrice": 173.5,
+    "grade": "C",
+    "score": 52.8,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "3715",
+    "name": "定穎投控",
+    "listedDate": "2026-12-16",
+    "listedPrice": 159.5,
+    "grade": "C",
+    "score": 53.1,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
   }
 ]
