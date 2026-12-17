@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-16T21:50:51.836Z",
+  "generatedAt": "2026-12-17T18:33:39.463Z",
   "observations": [
     {
       "symbol": "1101",
@@ -11801,12 +11801,12 @@
           "excessReturn": -0.1102
         },
         "20": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.0312,
+          "benchmarkReturn": -0.0028,
+          "excessReturn": 0.034
         }
       },
-      "status": "PENDING",
+      "status": "COMPLETE",
       "maximumReturn20d": 0.0442,
       "maximumDrawdown20d": -0.0663
     },
@@ -11831,12 +11831,12 @@
           "excessReturn": -0.1376
         },
         "20": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.0378,
+          "benchmarkReturn": -0.0028,
+          "excessReturn": -0.035
         }
       },
-      "status": "PENDING",
+      "status": "COMPLETE",
       "maximumReturn20d": 0.0156,
       "maximumDrawdown20d": -0.0978
     },
@@ -11897,7 +11897,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.2545,
+      "maximumReturn20d": 0.3523,
       "maximumDrawdown20d": 0.0068
     },
     {
@@ -11927,7 +11927,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.246,
+      "maximumReturn20d": 0.3431,
       "maximumDrawdown20d": 0.0068
     },
     {
@@ -11987,7 +11987,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.2267,
+      "maximumReturn20d": 0.3222,
       "maximumDrawdown20d": -0.0089
     },
     {
@@ -12107,7 +12107,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.2377,
+      "maximumReturn20d": 0.3341,
       "maximumDrawdown20d": 0.0448
     },
     {
@@ -12197,7 +12197,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.1845,
+      "maximumReturn20d": 0.2768,
       "maximumDrawdown20d": 0.0086
     },
     {
@@ -12306,9 +12306,9 @@
           "excessReturn": 0.0218
         },
         "10": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.0246,
+          "benchmarkReturn": -0.0932,
+          "excessReturn": 0.0686
         },
         "20": {
           "return": null,
@@ -12317,7 +12317,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": -0.0406,
+      "maximumReturn20d": -0.0246,
       "maximumDrawdown20d": -0.0866
     },
     {
@@ -12336,9 +12336,9 @@
           "excessReturn": 0.1211
         },
         "10": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.0482,
+          "benchmarkReturn": -0.0932,
+          "excessReturn": 0.1415
         },
         "20": {
           "return": null,
@@ -12377,7 +12377,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.0824,
+      "maximumReturn20d": 0.1667,
       "maximumDrawdown20d": -0.0216
     },
     {
@@ -12437,7 +12437,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.1062,
+      "maximumReturn20d": 0.1924,
       "maximumDrawdown20d": 0.0681
     },
     {
@@ -12527,7 +12527,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.0222,
+      "maximumReturn20d": 0.1019,
       "maximumDrawdown20d": -0.013
     },
     {
@@ -12587,7 +12587,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.0318,
+      "maximumReturn20d": 0.1121,
       "maximumDrawdown20d": -0.0037
     },
     {
@@ -12647,8 +12647,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": -0.0049,
+      "maximumDrawdown20d": -0.0049
     },
     {
       "symbol": "1476",
@@ -12677,8 +12677,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": 0.0259,
+      "maximumDrawdown20d": 0.0259
     },
     {
       "symbol": "1477",
@@ -12707,8 +12707,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": 0.0779,
+      "maximumDrawdown20d": 0.0779
     },
     {
       "symbol": "2412",
@@ -12737,8 +12737,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": -0.0144,
+      "maximumDrawdown20d": -0.0144
     },
     {
       "symbol": "3715",
@@ -12767,13 +12767,133 @@
         }
       },
       "status": "PENDING",
+      "maximumReturn20d": 0.0658,
+      "maximumDrawdown20d": 0.0658
+    },
+    {
+      "symbol": "1210",
+      "name": "大成",
+      "listedDate": "2026-12-17",
+      "listedPrice": 51.9,
+      "grade": "C",
+      "score": 64.1,
+      "revenue36mHigh": true,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "1229",
+      "name": "聯華",
+      "listedDate": "2026-12-17",
+      "listedPrice": 40.9,
+      "grade": "C",
+      "score": 55,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "1476",
+      "name": "儒鴻",
+      "listedDate": "2026-12-17",
+      "listedPrice": 396.5,
+      "grade": "C",
+      "score": 55.8,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "2412",
+      "name": "中華電",
+      "listedDate": "2026-12-17",
+      "listedPrice": 171,
+      "grade": "C",
+      "score": 50.9,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
       "maximumReturn20d": null,
       "maximumDrawdown20d": null
     }
   ],
   "summary": {
-    "total": 426,
-    "completed": 393,
+    "total": 430,
+    "completed": 395,
     "groups": {
       "A": {
         "count": 0,
@@ -12786,9 +12906,9 @@
         "hitRate20d": 0.2308
       },
       "C": {
-        "count": 343,
-        "average20dReturn": -0.0798,
-        "hitRate20d": 0.2974
+        "count": 345,
+        "average20dReturn": -0.0794,
+        "hitRate20d": 0.2986
       },
       "REVENUE_HIGH": {
         "count": 178,
@@ -12796,9 +12916,9 @@
         "hitRate20d": 0.1404
       },
       "OTHER": {
-        "count": 215,
-        "average20dReturn": -0.0326,
-        "hitRate20d": 0.4326
+        "count": 217,
+        "average20dReturn": -0.0324,
+        "hitRate20d": 0.4332
       }
     }
   }

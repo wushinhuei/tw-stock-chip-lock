@@ -4247,5 +4247,45 @@
     "score": 53.1,
     "revenue36mHigh": true,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1210",
+    "name": "大成",
+    "listedDate": "2026-12-17",
+    "listedPrice": 51.9,
+    "grade": "C",
+    "score": 64.1,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1229",
+    "name": "聯華",
+    "listedDate": "2026-12-17",
+    "listedPrice": 40.9,
+    "grade": "C",
+    "score": 55,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1476",
+    "name": "儒鴻",
+    "listedDate": "2026-12-17",
+    "listedPrice": 396.5,
+    "grade": "C",
+    "score": 55.8,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2412",
+    "name": "中華電",
+    "listedDate": "2026-12-17",
+    "listedPrice": 171,
+    "grade": "C",
+    "score": 50.9,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
   }
 ]
