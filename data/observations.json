@@ -4287,5 +4287,35 @@
     "score": 50.9,
     "revenue36mHigh": false,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1210",
+    "name": "大成",
+    "listedDate": "2026-12-18",
+    "listedPrice": 52.4,
+    "grade": "C",
+    "score": 54.5,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1229",
+    "name": "聯華",
+    "listedDate": "2026-12-18",
+    "listedPrice": 41.2,
+    "grade": "C",
+    "score": 61.1,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1476",
+    "name": "儒鴻",
+    "listedDate": "2026-12-18",
+    "listedPrice": 390.5,
+    "grade": "C",
+    "score": 57.3,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
   }
 ]
