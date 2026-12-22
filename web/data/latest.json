@@ -1,116 +1,23 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-21T21:46:30.000Z",
+  "generatedAt": "2026-12-22T20:02:56.163Z",
   "dataStatus": "COMPLETE",
   "candidateStatus": "VERIFIED",
   "potentialStocks": [
-    {
-      "symbol": "1210",
-      "name": "大成",
-      "market": "TWSE",
-      "eligible": true,
-      "candidateStatus": "VERIFIED",
-      "score": 77.7,
-      "rawScore": 77.7,
-      "scoreDenominator": 100,
-      "grade": "B",
-      "scoreBreakdown": {
-        "holders": 21,
-        "institutional": 19,
-        "technical": 18.74,
-        "revenue": 15,
-        "credit": 3,
-        "liquidity": 1,
-        "penalties": 0
-      },
-      "positiveReasons": [
-        "大戶增持且股東人數下降",
-        "投信連買至少3日",
-        "最新月營收創36個月新高",
-        "距60日頸線-2.3%"
-      ],
-      "riskReasons": [],
-      "technical": {
-        "barCount": 129,
-        "latestDate": "2026-12-21",
-        "close": 52,
-        "ma20": 51.865,
-        "ma60": 51.3775,
-        "averageVolume20": 1255.0082,
-        "averageTradeValue20": 65067471,
-        "prior60High": 53.2,
-        "necklineDistance": -0.0226,
-        "return20d": 0.0505,
-        "platformRange60": 0.0868,
-        "latestVolumeRatio20": 1.0569,
-        "latestVolume120High": false,
-        "baseGatePass": true
-      },
-      "holders": {
-        "weeks": 3,
-        "largeHolderRatios": [
-          1.6101,
-          1.6128,
-          1.6139000000000001
-        ],
-        "totalHolders": [
-          198204,
-          197628,
-          196840
-        ],
-        "ratioIncreasing": true,
-        "holderCountDecreasing": true,
-        "twoWeekLargeHolderChange": 0.0038
-      },
-      "institutional": {
-        "trustBuyStreak": 5,
-        "foreignBuyStreak": 0,
-        "concentration5d": 0.2121,
-        "sameDayForeignTrustBuy": false,
-        "simultaneousBuy3d": false
-      },
-      "revenue": {
-        "monthlyRevenue": 9929412,
-        "latestRevenueMonth": "2026-11",
-        "revenueYoY": 0.121,
-        "revenue36mHigh": true,
-        "revenueDataStatus": "COMPLETE",
-        "validMonths": 36
-      },
-      "credit": {
-        "marginBalance": 599,
-        "shortBalance": 0,
-        "shortToMarginRatio": 0,
-        "margin5dChange": 0.0436
-      },
-      "mopsDisclosures": [],
-      "riskEvents": [
-        {
-          "symbol": "1210",
-          "name": "大成",
-          "date": "2026-05-29",
-          "publishedDate": "2026-12-21",
-          "eventType": "SHAREHOLDER_MEETING",
-          "meetingType": "常會",
-          "electronicVoting": "強制",
-          "source": "MOPS_T187AP41_L"
-        }
-      ]
-    },
     {
       "symbol": "1476",
       "name": "儒鴻",
       "market": "TWSE",
       "eligible": true,
       "candidateStatus": "VERIFIED",
-      "score": 68.3,
-      "rawScore": 68.3,
+      "score": 69.8,
+      "rawScore": 69.8,
       "scoreDenominator": 100,
       "grade": "B",
       "scoreBreakdown": {
         "holders": 25,
         "institutional": 19,
-        "technical": 17.26,
+        "technical": 18.75,
         "revenue": 3,
         "credit": 0,
         "liquidity": 4,
@@ -119,22 +26,22 @@
       "positiveReasons": [
         "大戶增持且股東人數下降",
         "投信連買至少3日",
-        "距60日頸線-2.7%"
+        "距60日頸線-1.2%"
       ],
       "riskReasons": [],
       "technical": {
         "barCount": 129,
-        "latestDate": "2026-12-21",
-        "close": 390.5,
-        "ma20": 382.7,
-        "ma60": 343.9167,
-        "averageVolume20": 2021.6241,
-        "averageTradeValue20": 774716402,
+        "latestDate": "2026-12-22",
+        "close": 396.5,
+        "ma20": 384,
+        "ma60": 345.9583,
+        "averageVolume20": 1916.2589,
+        "averageTradeValue20": 736726158,
         "prior60High": 401.5,
-        "necklineDistance": -0.0274,
-        "return20d": 0.0877,
+        "necklineDistance": -0.0125,
+        "return20d": 0.0702,
         "platformRange60": 0.4843,
-        "latestVolumeRatio20": 0.5598,
+        "latestVolumeRatio20": 0.6368,
         "latestVolume120High": false,
         "baseGatePass": true
       },
@@ -157,7 +64,7 @@
       "institutional": {
         "trustBuyStreak": 5,
         "foreignBuyStreak": 0,
-        "concentration5d": 0.1728,
+        "concentration5d": 0.1734,
         "sameDayForeignTrustBuy": false,
         "simultaneousBuy3d": false
       },
@@ -170,10 +77,10 @@
         "validMonths": 36
       },
       "credit": {
-        "marginBalance": 559,
-        "shortBalance": 45,
-        "shortToMarginRatio": 0.0805,
-        "margin5dChange": -0.0312
+        "marginBalance": 574,
+        "shortBalance": 47,
+        "shortToMarginRatio": 0.0819,
+        "margin5dChange": -0.0369
       },
       "mopsDisclosures": [],
       "riskEvents": [
@@ -190,111 +97,19 @@
       ]
     },
     {
-      "symbol": "1229",
-      "name": "聯華",
-      "market": "TWSE",
-      "eligible": true,
-      "candidateStatus": "VERIFIED",
-      "score": 59.1,
-      "rawScore": 59.1,
-      "scoreDenominator": 100,
-      "grade": "C",
-      "scoreBreakdown": {
-        "holders": 21,
-        "institutional": 19,
-        "technical": 17.12,
-        "revenue": 0,
-        "credit": 0,
-        "liquidity": 2,
-        "penalties": 0
-      },
-      "positiveReasons": [
-        "大戶增持且股東人數下降",
-        "投信連買至少3日",
-        "距60日頸線-1.5%"
-      ],
-      "riskReasons": [],
-      "technical": {
-        "barCount": 129,
-        "latestDate": "2026-12-21",
-        "close": 41.65,
-        "ma20": 40.7525,
-        "ma60": 39.9825,
-        "averageVolume20": 3445.0027,
-        "averageTradeValue20": 141391496,
-        "prior60High": 42.3,
-        "necklineDistance": -0.0154,
-        "return20d": 0.0804,
-        "platformRange60": 0.1402,
-        "latestVolumeRatio20": 1.8242,
-        "latestVolume120High": false,
-        "baseGatePass": true
-      },
-      "holders": {
-        "weeks": 3,
-        "largeHolderRatios": [
-          1.6346,
-          1.6376,
-          1.6397
-        ],
-        "totalHolders": [
-          202114,
-          200486,
-          199890
-        ],
-        "ratioIncreasing": true,
-        "holderCountDecreasing": true,
-        "twoWeekLargeHolderChange": 0.0051
-      },
-      "institutional": {
-        "trustBuyStreak": 4,
-        "foreignBuyStreak": 0,
-        "concentration5d": 0.594,
-        "sameDayForeignTrustBuy": false,
-        "simultaneousBuy3d": false
-      },
-      "revenue": {
-        "monthlyRevenue": 1049799,
-        "latestRevenueMonth": "2026-11",
-        "revenueYoY": -0.1756,
-        "revenue36mHigh": false,
-        "revenueDataStatus": "COMPLETE",
-        "validMonths": 36
-      },
-      "credit": {
-        "marginBalance": 2854,
-        "shortBalance": 16,
-        "shortToMarginRatio": 0.0056,
-        "margin5dChange": -0.0031
-      },
-      "mopsDisclosures": [],
-      "riskEvents": [
-        {
-          "symbol": "1229",
-          "name": "聯華",
-          "date": "2026-05-28",
-          "publishedDate": "2026-12-21",
-          "eventType": "SHAREHOLDER_MEETING",
-          "meetingType": "常會",
-          "electronicVoting": "強制",
-          "source": "MOPS_T187AP41_L"
-        }
-      ]
-    },
-    {
       "symbol": "2548",
       "name": "華固",
       "market": "TWSE",
       "eligible": true,
       "candidateStatus": "VERIFIED",
-      "score": 58.4,
-      "rawScore": 58.4,
+      "score": 61.6,
+      "rawScore": 61.6,
       "scoreDenominator": 100,
       "grade": "C",
       "scoreBreakdown": {
         "holders": 25,
         "institutional": 19,
-        "technical": 11.4,
+        "technical": 14.55,
         "revenue": 0,
         "credit": 0,
         "liquidity": 3,
@@ -303,22 +118,22 @@
       "positiveReasons": [
         "大戶增持且股東人數下降",
         "投信連買至少3日",
-        "距60日頸線-3.6%"
+        "距60日頸線-0.4%"
       ],
       "riskReasons": [],
       "technical": {
         "barCount": 129,
-        "latestDate": "2026-12-21",
-        "close": 107,
-        "ma20": 97.895,
-        "ma60": 94.0617,
-        "averageVolume20": 2993.1904,
-        "averageTradeValue20": 305051094,
+        "latestDate": "2026-12-22",
+        "close": 110.5,
+        "ma20": 98.77,
+        "ma60": 94.3317,
+        "averageVolume20": 3294.4139,
+        "averageTradeValue20": 339362535,
         "prior60High": 111,
-        "necklineDistance": -0.036,
-        "return20d": 0.2159,
+        "necklineDistance": -0.0045,
+        "return20d": 0.1882,
         "platformRange60": 0.2686,
-        "latestVolumeRatio20": 2.724,
+        "latestVolumeRatio20": 2.3159,
         "latestVolume120High": false,
         "baseGatePass": true
       },
@@ -339,9 +154,9 @@
         "twoWeekLargeHolderChange": 0.022
       },
       "institutional": {
-        "trustBuyStreak": 4,
+        "trustBuyStreak": 5,
         "foreignBuyStreak": 0,
-        "concentration5d": 0.4047,
+        "concentration5d": 0.4357,
         "sameDayForeignTrustBuy": false,
         "simultaneousBuy3d": false
       },
@@ -354,10 +169,10 @@
         "validMonths": 36
       },
       "credit": {
-        "marginBalance": 1855,
-        "shortBalance": 47,
-        "shortToMarginRatio": 0.0253,
-        "margin5dChange": -0.283
+        "marginBalance": 1801,
+        "shortBalance": 97,
+        "shortToMarginRatio": 0.0539,
+        "margin5dChange": -0.3155
       },
       "mopsDisclosures": [],
       "riskEvents": [
@@ -374,21 +189,205 @@
       ]
     },
     {
+      "symbol": "1229",
+      "name": "聯華",
+      "market": "TWSE",
+      "eligible": true,
+      "candidateStatus": "VERIFIED",
+      "score": 60.1,
+      "rawScore": 60.1,
+      "scoreDenominator": 100,
+      "grade": "C",
+      "scoreBreakdown": {
+        "holders": 21,
+        "institutional": 19,
+        "technical": 18.07,
+        "revenue": 0,
+        "credit": 0,
+        "liquidity": 2,
+        "penalties": 0
+      },
+      "positiveReasons": [
+        "大戶增持且股東人數下降",
+        "投信連買至少3日",
+        "距60日頸線-0.6%"
+      ],
+      "riskReasons": [],
+      "technical": {
+        "barCount": 129,
+        "latestDate": "2026-12-22",
+        "close": 42.05,
+        "ma20": 40.8025,
+        "ma60": 40.0175,
+        "averageVolume20": 3477.7665,
+        "averageTradeValue20": 143168287,
+        "prior60High": 42.3,
+        "necklineDistance": -0.0059,
+        "return20d": 0.0244,
+        "platformRange60": 0.1402,
+        "latestVolumeRatio20": 1.8254,
+        "latestVolume120High": false,
+        "baseGatePass": true
+      },
+      "holders": {
+        "weeks": 3,
+        "largeHolderRatios": [
+          1.6346,
+          1.6376,
+          1.6397
+        ],
+        "totalHolders": [
+          202114,
+          200486,
+          199890
+        ],
+        "ratioIncreasing": true,
+        "holderCountDecreasing": true,
+        "twoWeekLargeHolderChange": 0.0051
+      },
+      "institutional": {
+        "trustBuyStreak": 5,
+        "foreignBuyStreak": 0,
+        "concentration5d": 0.6433,
+        "sameDayForeignTrustBuy": false,
+        "simultaneousBuy3d": false
+      },
+      "revenue": {
+        "monthlyRevenue": 1049799,
+        "latestRevenueMonth": "2026-11",
+        "revenueYoY": -0.1756,
+        "revenue36mHigh": false,
+        "revenueDataStatus": "COMPLETE",
+        "validMonths": 36
+      },
+      "credit": {
+        "marginBalance": 2818,
+        "shortBalance": 13,
+        "shortToMarginRatio": 0.0046,
+        "margin5dChange": -0.0202
+      },
+      "mopsDisclosures": [],
+      "riskEvents": [
+        {
+          "symbol": "1229",
+          "name": "聯華",
+          "date": "2026-05-28",
+          "publishedDate": "2026-12-21",
+          "eventType": "SHAREHOLDER_MEETING",
+          "meetingType": "常會",
+          "electronicVoting": "強制",
+          "source": "MOPS_T187AP41_L"
+        }
+      ]
+    },
+    {
+      "symbol": "3661",
+      "name": "世芯-KY",
+      "market": "TWSE",
+      "eligible": true,
+      "candidateStatus": "VERIFIED",
+      "score": 57.8,
+      "rawScore": 57.8,
+      "scoreDenominator": 100,
+      "grade": "C",
+      "scoreBreakdown": {
+        "holders": 8,
+        "institutional": 9.976,
+        "technical": 16.78,
+        "revenue": 15,
+        "credit": 3,
+        "liquidity": 5,
+        "penalties": 0
+      },
+      "positiveReasons": [
+        "投信連買至少3日",
+        "最新月營收創36個月新高",
+        "距60日頸線-3.2%"
+      ],
+      "riskReasons": [],
+      "technical": {
+        "barCount": 129,
+        "latestDate": "2026-12-22",
+        "close": 4665,
+        "ma20": 4136.25,
+        "ma60": 3826,
+        "averageVolume20": 4365.1189,
+        "averageTradeValue20": 18370726472,
+        "prior60High": 4820,
+        "necklineDistance": -0.0322,
+        "return20d": 0.1916,
+        "platformRange60": 0.8086,
+        "latestVolumeRatio20": 0.772,
+        "latestVolume120High": false,
+        "baseGatePass": true
+      },
+      "holders": {
+        "weeks": 3,
+        "largeHolderRatios": [
+          1.0903,
+          1.0535,
+          1.0645
+        ],
+        "totalHolders": [
+          196240,
+          176552,
+          163900
+        ],
+        "ratioIncreasing": false,
+        "holderCountDecreasing": true,
+        "twoWeekLargeHolderChange": -0.0258
+      },
+      "institutional": {
+        "trustBuyStreak": 5,
+        "foreignBuyStreak": 0,
+        "concentration5d": 0.0248,
+        "sameDayForeignTrustBuy": false,
+        "simultaneousBuy3d": false
+      },
+      "revenue": {
+        "monthlyRevenue": 10544618,
+        "latestRevenueMonth": "2026-11",
+        "revenueYoY": 5.2089,
+        "revenue36mHigh": true,
+        "revenueDataStatus": "COMPLETE",
+        "validMonths": 36
+      },
+      "credit": {
+        "marginBalance": 3961,
+        "shortBalance": 109,
+        "shortToMarginRatio": 0.0275,
+        "margin5dChange": 0.0957
+      },
+      "mopsDisclosures": [],
+      "riskEvents": [
+        {
+          "symbol": "3661",
+          "name": "世芯-KY",
+          "date": "2026-05-26",
+          "publishedDate": "2026-12-21",
+          "eventType": "SHAREHOLDER_MEETING",
+          "meetingType": "常會",
+          "electronicVoting": "強制",
+          "source": "MOPS_T187AP41_L"
+        }
+      ]
+    },
+    {
       "symbol": "2412",
       "name": "中華電",
       "market": "TWSE",
       "eligible": true,
       "candidateStatus": "VERIFIED",
-      "score": 56,
-      "rawScore": 56,
+      "score": 54.9,
+      "rawScore": 54.9,
       "scoreDenominator": 100,
       "grade": "C",
       "scoreBreakdown": {
         "holders": 13,
-        "institutional": 10.1333,
+        "institutional": 12.0947,
         "technical": 19.84,
         "revenue": 3,
-        "credit": 5,
+        "credit": 2,
         "liquidity": 5,
         "penalties": 0
       },
@@ -398,17 +397,17 @@
       "riskReasons": [],
       "technical": {
         "barCount": 129,
-        "latestDate": "2026-12-21",
+        "latestDate": "2026-12-22",
         "close": 172.5,
-        "ma20": 166.75,
-        "ma60": 158.8583,
-        "averageVolume20": 26438.0736,
-        "averageTradeValue20": 4403236343,
+        "ma20": 167.15,
+        "ma60": 159.3167,
+        "averageVolume20": 23705.4505,
+        "averageTradeValue20": 3948796849,
         "prior60High": 174.5,
         "necklineDistance": -0.0115,
         "return20d": 0.0486,
         "platformRange60": 0.2203,
-        "latestVolumeRatio20": 0.4919,
+        "latestVolumeRatio20": 0.3131,
         "latestVolume120High": false,
         "baseGatePass": true
       },
@@ -429,9 +428,9 @@
         "twoWeekLargeHolderChange": 0.0018
       },
       "institutional": {
-        "trustBuyStreak": 1,
+        "trustBuyStreak": 2,
         "foreignBuyStreak": 0,
-        "concentration5d": 0.065,
+        "concentration5d": 0.0619,
         "sameDayForeignTrustBuy": false,
         "simultaneousBuy3d": false
       },
@@ -444,10 +443,10 @@
         "validMonths": 36
       },
       "credit": {
-        "marginBalance": 868,
-        "shortBalance": 302,
-        "shortToMarginRatio": 0.3479,
-        "margin5dChange": 0.0508
+        "marginBalance": 900,
+        "shortBalance": 295,
+        "shortToMarginRatio": 0.3278,
+        "margin5dChange": -0.1388
       },
       "mopsDisclosures": [],
       "riskEvents": [
@@ -13071,13 +13070,13 @@
     }
   ],
   "manifest": {
-    "generatedAt": "2026-12-21T21:46:30.000Z",
+    "generatedAt": "2026-12-22T20:02:56.163Z",
     "status": "COMPLETE",
     "canPublishRanking": true,
     "sourceDates": {
-      "prices": "2026-12-21",
-      "institutional": "2026-12-21",
-      "margin": "2026-12-21",
+      "prices": "2026-12-22",
+      "institutional": "2026-12-22",
+      "margin": "2026-12-22",
       "tdcc": "2026-12-18",
       "mops": "2026-12-21",
       "shareholderMeetings": "2026-12-31",
@@ -13089,8 +13088,8 @@
     "sources": {
       "prices": {
         "provider": "TWSE_MI_INDEX",
-        "date": "2026-12-21",
-        "rows": 140884,
+        "date": "2026-12-22",
+        "rows": 140893,
         "coverage": {
           "dates": 129,
           "minimumDates": 120,
@@ -13101,8 +13100,8 @@
       },
       "institutional": {
         "provider": "TWSE_T86",
-        "date": "2026-12-21",
-        "rows": 10787,
+        "date": "2026-12-22",
+        "rows": 10773,
         "coverage": {
           "dates": 10,
           "minimumDates": 5,
@@ -13113,7 +13112,7 @@
       },
       "margin": {
         "provider": "TWSE_MI_MARGN",
-        "date": "2026-12-21",
+        "date": "2026-12-22",
         "rows": 10724,
         "coverage": {
           "dates": 10,
@@ -13155,12 +13154,12 @@
       "monthlyRevenue": {
         "provider": "MOPS_T21_ARCHIVE",
         "date": "2026-11",
-        "rows": 38826,
+        "rows": 38811,
         "months": 36,
         "ok": true,
         "warning": null
       }
     },
-    "payloadSha256": "eca63f5e136a8cd1d00830d7d3f2c07ac944b2197862cb637972841d74227b32"
+    "payloadSha256": "1426bd2858230e5ece7ccf09d3541b13bcbe430385aed0bc903c819a18ab6722"
   }
 }
