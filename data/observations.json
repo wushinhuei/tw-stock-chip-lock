@@ -4417,5 +4417,35 @@
     "score": 57.8,
     "revenue36mHigh": true,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1229",
+    "name": "聯華",
+    "listedDate": "2026-12-23",
+    "listedPrice": 41.95,
+    "grade": "C",
+    "score": 59.3,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1476",
+    "name": "儒鴻",
+    "listedDate": "2026-12-23",
+    "listedPrice": 386.5,
+    "grade": "B",
+    "score": 66.3,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2412",
+    "name": "中華電",
+    "listedDate": "2026-12-23",
+    "listedPrice": 169.5,
+    "grade": "C",
+    "score": 51.3,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
   }
 ]
