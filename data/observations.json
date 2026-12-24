@@ -4447,5 +4447,55 @@
     "score": 51.3,
     "revenue36mHigh": false,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1210",
+    "name": "大成",
+    "listedDate": "2026-12-24",
+    "listedPrice": 52.4,
+    "grade": "A",
+    "score": 82.5,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1229",
+    "name": "聯華",
+    "listedDate": "2026-12-24",
+    "listedPrice": 41.9,
+    "grade": "C",
+    "score": 59.2,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1476",
+    "name": "儒鴻",
+    "listedDate": "2026-12-24",
+    "listedPrice": 386.5,
+    "grade": "B",
+    "score": 66.3,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1477",
+    "name": "聚陽",
+    "listedDate": "2026-12-24",
+    "listedPrice": 292,
+    "grade": "B",
+    "score": 71.3,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "6446",
+    "name": "藥華藥",
+    "listedDate": "2026-12-24",
+    "listedPrice": 1440,
+    "grade": "C",
+    "score": 55,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
   }
 ]
