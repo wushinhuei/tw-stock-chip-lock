@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T19:37:55.238Z",
+  "generatedAt": "2026-12-25T19:25:57.515Z",
   "observations": [
     {
       "symbol": "1101",
@@ -13491,6 +13491,36 @@
       "maximumDrawdown20d": null
     },
     {
+      "symbol": "2501",
+      "name": "國建",
+      "listedDate": "2026-12-24",
+      "listedPrice": 22.55,
+      "grade": "C",
+      "score": 53,
+      "revenue36mHigh": false,
+      "candidateStatus": "PROVISIONAL",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
       "symbol": "6446",
       "name": "藥華藥",
       "listedDate": "2026-12-24",
@@ -13522,7 +13552,7 @@
     }
   ],
   "summary": {
-    "total": 451,
+    "total": 452,
     "completed": 408,
     "groups": {
       "A": {
