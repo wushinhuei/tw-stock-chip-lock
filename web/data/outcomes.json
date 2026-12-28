@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T08:45:38.726Z",
+  "generatedAt": "2026-12-28T23:29:27.969Z",
   "observations": [
     {
       "symbol": "1101",
@@ -12251,12 +12251,12 @@
           "excessReturn": 0.1354
         },
         "20": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.0271,
+          "benchmarkReturn": -0.0384,
+          "excessReturn": 0.0655
         }
       },
-      "status": "PENDING",
+      "status": "COMPLETE",
       "maximumReturn20d": 0.0881,
       "maximumDrawdown20d": -0.0108
     },
@@ -12281,12 +12281,12 @@
           "excessReturn": 0.0858
         },
         "20": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.0211,
+          "benchmarkReturn": -0.0384,
+          "excessReturn": 0.0596
         }
       },
-      "status": "PENDING",
+      "status": "COMPLETE",
       "maximumReturn20d": 0.0483,
       "maximumDrawdown20d": -0.0363
     },
@@ -12576,9 +12576,9 @@
           "excessReturn": 0.0768
         },
         "10": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.0804,
+          "benchmarkReturn": 0.0313,
+          "excessReturn": 0.049
         },
         "20": {
           "return": null,
@@ -12606,9 +12606,9 @@
           "excessReturn": -0.021
         },
         "10": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.003,
+          "benchmarkReturn": 0.0313,
+          "excessReturn": -0.0284
         },
         "20": {
           "return": null,
@@ -12647,7 +12647,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.0231,
+      "maximumReturn20d": 0.0414,
       "maximumDrawdown20d": -0.0049
     },
     {
@@ -12678,7 +12678,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0259,
-      "maximumDrawdown20d": 0
+      "maximumDrawdown20d": -0.0194
     },
     {
       "symbol": "1477",
@@ -12708,7 +12708,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.087,
-      "maximumDrawdown20d": 0.0525
+      "maximumDrawdown20d": 0.0471
     },
     {
       "symbol": "2412",
@@ -12738,7 +12738,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.0058,
-      "maximumDrawdown20d": -0.0231
+      "maximumDrawdown20d": -0.0259
     },
     {
       "symbol": "3715",
@@ -12768,7 +12768,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0658,
-      "maximumDrawdown20d": -0.0627
+      "maximumDrawdown20d": -0.0658
     },
     {
       "symbol": "1210",
@@ -12798,7 +12798,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0135,
-      "maximumDrawdown20d": 0.0019
+      "maximumDrawdown20d": -0.0039
     },
     {
       "symbol": "1229",
@@ -12827,7 +12827,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.0281,
+      "maximumReturn20d": 0.0465,
       "maximumDrawdown20d": 0.0073
     },
     {
@@ -12858,7 +12858,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0,
-      "maximumDrawdown20d": -0.0252
+      "maximumDrawdown20d": -0.0441
     },
     {
       "symbol": "2412",
@@ -12888,7 +12888,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0088,
-      "maximumDrawdown20d": -0.0088
+      "maximumDrawdown20d": -0.0117
     },
     {
       "symbol": "1210",
@@ -12901,9 +12901,9 @@
       "candidateStatus": "VERIFIED",
       "horizons": {
         "5": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.0134,
+          "benchmarkReturn": -0.0128,
+          "excessReturn": -0.0006
         },
         "10": {
           "return": null,
@@ -12918,7 +12918,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0038,
-      "maximumDrawdown20d": -0.0076
+      "maximumDrawdown20d": -0.0134
     },
     {
       "symbol": "1229",
@@ -12931,9 +12931,9 @@
       "candidateStatus": "VERIFIED",
       "horizons": {
         "5": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": 0.0388,
+          "benchmarkReturn": -0.0128,
+          "excessReturn": 0.0516
         },
         "10": {
           "return": null,
@@ -12947,7 +12947,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.0206,
+      "maximumReturn20d": 0.0388,
       "maximumDrawdown20d": 0.0109
     },
     {
@@ -12961,9 +12961,9 @@
       "candidateStatus": "VERIFIED",
       "horizons": {
         "5": {
-          "return": null,
-          "benchmarkReturn": null,
-          "excessReturn": null
+          "return": -0.0294,
+          "benchmarkReturn": -0.0128,
+          "excessReturn": -0.0167
         },
         "10": {
           "return": null,
@@ -12978,7 +12978,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0154,
-      "maximumDrawdown20d": -0.0102
+      "maximumDrawdown20d": -0.0294
     },
     {
       "symbol": "1210",
@@ -13008,7 +13008,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0115,
-      "maximumDrawdown20d": 0.0077
+      "maximumDrawdown20d": -0.0058
     },
     {
       "symbol": "1229",
@@ -13037,7 +13037,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": 0.0096,
+      "maximumReturn20d": 0.0276,
       "maximumDrawdown20d": 0.006
     },
     {
@@ -13068,7 +13068,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0154,
-      "maximumDrawdown20d": -0.0102
+      "maximumDrawdown20d": -0.0294
     },
     {
       "symbol": "2412",
@@ -13098,7 +13098,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0,
-      "maximumDrawdown20d": -0.0174
+      "maximumDrawdown20d": -0.0203
     },
     {
       "symbol": "2548",
@@ -13128,7 +13128,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0981,
-      "maximumDrawdown20d": 0.0327
+      "maximumDrawdown20d": 0.028
     },
     {
       "symbol": "1229",
@@ -13157,7 +13157,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": -0.0024,
+      "maximumReturn20d": 0.0178,
       "maximumDrawdown20d": -0.0036
     },
     {
@@ -13188,7 +13188,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.0252,
-      "maximumDrawdown20d": -0.0252
+      "maximumDrawdown20d": -0.0441
     },
     {
       "symbol": "2412",
@@ -13218,7 +13218,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.0145,
-      "maximumDrawdown20d": -0.0174
+      "maximumDrawdown20d": -0.0203
     },
     {
       "symbol": "2548",
@@ -13248,7 +13248,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0633,
-      "maximumDrawdown20d": 0.0407
+      "maximumDrawdown20d": -0.0045
     },
     {
       "symbol": "3661",
@@ -13278,7 +13278,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": -0.0997,
-      "maximumDrawdown20d": -0.1158
+      "maximumDrawdown20d": -0.1833
     },
     {
       "symbol": "1229",
@@ -13307,7 +13307,7 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": -0.0012,
+      "maximumReturn20d": 0.0203,
       "maximumDrawdown20d": -0.0012
     },
     {
@@ -13338,7 +13338,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0,
-      "maximumDrawdown20d": 0
+      "maximumDrawdown20d": -0.0194
     },
     {
       "symbol": "2412",
@@ -13368,7 +13368,7 @@
       },
       "status": "PENDING",
       "maximumReturn20d": 0.0029,
-      "maximumDrawdown20d": 0.0029
+      "maximumDrawdown20d": -0.0029
     },
     {
       "symbol": "1210",
@@ -13397,8 +13397,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": -0.0134,
+      "maximumDrawdown20d": -0.0134
     },
     {
       "symbol": "1229",
@@ -13427,8 +13427,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": 0.0215,
+      "maximumDrawdown20d": 0.0215
     },
     {
       "symbol": "1476",
@@ -13457,8 +13457,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": -0.0194,
+      "maximumDrawdown20d": -0.0194
     },
     {
       "symbol": "1477",
@@ -13487,8 +13487,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": -0.0103,
+      "maximumDrawdown20d": -0.0103
     },
     {
       "symbol": "2501",
@@ -13517,8 +13517,8 @@
         }
       },
       "status": "PENDING",
-      "maximumReturn20d": null,
-      "maximumDrawdown20d": null
+      "maximumReturn20d": 0.0155,
+      "maximumDrawdown20d": 0.0155
     },
     {
       "symbol": "6446",
@@ -13547,13 +13547,133 @@
         }
       },
       "status": "PENDING",
+      "maximumReturn20d": 0.0035,
+      "maximumDrawdown20d": 0.0035
+    },
+    {
+      "symbol": "1229",
+      "name": "聯華",
+      "listedDate": "2026-12-28",
+      "listedPrice": 42.8,
+      "grade": "C",
+      "score": 60.7,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "1477",
+      "name": "聚陽",
+      "listedDate": "2026-12-28",
+      "listedPrice": 289,
+      "grade": "C",
+      "score": 57.3,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "2548",
+      "name": "華固",
+      "listedDate": "2026-12-28",
+      "listedPrice": 110,
+      "grade": "C",
+      "score": 57.6,
+      "revenue36mHigh": false,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
+      "maximumReturn20d": null,
+      "maximumDrawdown20d": null
+    },
+    {
+      "symbol": "6446",
+      "name": "藥華藥",
+      "listedDate": "2026-12-28",
+      "listedPrice": 1445,
+      "grade": "B",
+      "score": 65.4,
+      "revenue36mHigh": true,
+      "candidateStatus": "VERIFIED",
+      "horizons": {
+        "5": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "10": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        },
+        "20": {
+          "return": null,
+          "benchmarkReturn": null,
+          "excessReturn": null
+        }
+      },
+      "status": "PENDING",
       "maximumReturn20d": null,
       "maximumDrawdown20d": null
     }
   ],
   "summary": {
-    "total": 452,
-    "completed": 408,
+    "total": 456,
+    "completed": 410,
     "groups": {
       "A": {
         "count": 0,
@@ -13566,9 +13686,9 @@
         "hitRate20d": 0.2308
       },
       "C": {
-        "count": 358,
-        "average20dReturn": -0.0718,
-        "hitRate20d": 0.3156
+        "count": 360,
+        "average20dReturn": -0.0712,
+        "hitRate20d": 0.3194
       },
       "REVENUE_HIGH": {
         "count": 178,
@@ -13576,9 +13696,9 @@
         "hitRate20d": 0.1404
       },
       "OTHER": {
-        "count": 230,
-        "average20dReturn": -0.0232,
-        "hitRate20d": 0.4522
+        "count": 232,
+        "average20dReturn": -0.0227,
+        "hitRate20d": 0.4569
       }
     }
   }
