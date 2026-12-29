@@ -4547,5 +4547,65 @@
     "score": 65.4,
     "revenue36mHigh": true,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1210",
+    "name": "大成",
+    "listedDate": "2026-12-29",
+    "listedPrice": 52.2,
+    "grade": "A",
+    "score": 82.1,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1229",
+    "name": "聯華",
+    "listedDate": "2026-12-29",
+    "listedPrice": 43,
+    "grade": "C",
+    "score": 64.7,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1477",
+    "name": "聚陽",
+    "listedDate": "2026-12-29",
+    "listedPrice": 283,
+    "grade": "C",
+    "score": 61.3,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2548",
+    "name": "華固",
+    "listedDate": "2026-12-29",
+    "listedPrice": 110,
+    "grade": "C",
+    "score": 62.6,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2603",
+    "name": "長榮",
+    "listedDate": "2026-12-29",
+    "listedPrice": 261,
+    "grade": "C",
+    "score": 52,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "6446",
+    "name": "藥華藥",
+    "listedDate": "2026-12-29",
+    "listedPrice": 1460,
+    "grade": "B",
+    "score": 70.3,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
   }
 ]
