@@ -4667,5 +4667,55 @@
     "score": 56.5,
     "revenue36mHigh": true,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "1229",
+    "name": "聯華",
+    "listedDate": "2026-12-31",
+    "listedPrice": 43.55,
+    "grade": "C",
+    "score": 60.5,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2451",
+    "name": "創見",
+    "listedDate": "2026-12-31",
+    "listedPrice": 309,
+    "grade": "B",
+    "score": 66.2,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "2464",
+    "name": "盟立",
+    "listedDate": "2026-12-31",
+    "listedPrice": 207.5,
+    "grade": "C",
+    "score": 50.4,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "6446",
+    "name": "藥華藥",
+    "listedDate": "2026-12-31",
+    "listedPrice": 1445,
+    "grade": "C",
+    "score": 55.8,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "6526",
+    "name": "達發",
+    "listedDate": "2026-12-31",
+    "listedPrice": 896,
+    "grade": "C",
+    "score": 59.5,
+    "revenue36mHigh": true,
+    "candidateStatus": "VERIFIED"
   }
 ]
