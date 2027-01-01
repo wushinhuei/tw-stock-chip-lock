@@ -4717,5 +4717,15 @@
     "score": 59.5,
     "revenue36mHigh": true,
     "candidateStatus": "VERIFIED"
+  },
+  {
+    "symbol": "9939",
+    "name": "宏全",
+    "listedDate": "2026-12-31",
+    "listedPrice": 136,
+    "grade": "C",
+    "score": 55.4,
+    "revenue36mHigh": false,
+    "candidateStatus": "VERIFIED"
   }
 ]
